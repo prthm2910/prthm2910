@@ -31,7 +31,7 @@
   - ⚙️ <b>Core Stack:</b> Python, FastAPI, Django, LangGraph, SQLGlot, Apache Spark, Terraform, & AWS.<br>
   - 🎯 <b>Goal:</b> Architecting high-throughput backend systems, reliable agentic AI pipelines, and giving back to open source.<br>
   - 💬 <b>Ask me about:</b> Multi-agent orchestration, PII masking gateways, GGUF quantization, and serverless ETL streams.<br>
-  - 📫 <b>How to reach me:</b> [YOUR_EMAIL_ADDRESS]
+  - 📫 <b>How to reach me:</b> pratham.kubasad2004@gmail.com
 </p>
 
 ###
