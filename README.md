@@ -90,6 +90,6 @@
 
 ###
 
-![GitHub Stats](https://ghstats.dev/api/card?username=prthm2910&hide=trend,avg,stars,followers,streak,grade)
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/prthm2910?cardType=level&theme=github-dark&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card) ![Top Langs](https://github-states-generator.vercel.app/api/top-langs/?username=prthm2910&theme=dark&show_icons=true)
 
 ###
